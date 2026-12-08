@@ -8,7 +8,7 @@ staged draft: a human approves before anything is sent.**
 
 ## OVIA Inc Studio Lab
 
-OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: technology that answers, learns, creates, immerses, protects and lasts, all of it managed end to end.
+OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: systems that answer, learn, create, immerse, secure and last, all of it managed end to end.
 
 This repository is the factory floor behind that work: the review engine that reads a business website the way a customer would, the rescue and chase campaigns that follow up on unsigned estimates and missing documents, and the packets that turn findings into a first conversation. Every output is a staged draft. Nothing is sent until a human approves it, and nothing in a draft invents what a website cannot prove.
 

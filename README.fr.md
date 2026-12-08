@@ -6,7 +6,7 @@ Le moteur de vente et les générateurs de campagnes derrière les offres d'opé
 
 ## OVIA Inc Studio Lab
 
-OVIA est un studio et un laboratoire qui conçoit, construit et exploite des technologies pour tous, dans tous les domaines : des technologies qui répondent, apprennent, créent, immergent, protègent et durent, le tout géré de bout en bout.
+OVIA est un studio et un laboratoire qui conçoit, construit et exploite des technologies pour tous, dans tous les domaines : des systèmes qui répondent, apprennent, créent, immergent, sécurisent et durent, le tout géré de bout en bout.
 
 Ce dépôt est l'atelier derrière ce travail : le moteur d'évaluation qui lit le site web d'une entreprise comme le ferait un client, les campagnes de relance et de chasse qui suivent les devis non signés et les documents manquants, et les paquets qui transforment les constats en première conversation. Chaque production est un brouillon préparé. Rien n'est envoyé avant l'approbation d'un humain, et rien dans un brouillon n'invente ce qu'un site web ne peut pas prouver.
 
